@@ -32,6 +32,10 @@
 
 ## 🌱 Currently Interested In
 
-- LLM 기반 AI Agent 개발 공부(LangGraph)
+- LLM 기반 AI Agent 개발 공부 (LangGraph)
 - 웹 서비스와 AI 모델의 실용적인 통합
 - 클린 아키텍처 및 CI/CD 파이프라인 구축
+
+## 📋 Portfolio
+
+[![Notion](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white)](https://www.notion.so/f45dc2423536839abdea81f410767b13)
